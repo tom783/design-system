@@ -169,6 +169,9 @@ gh run list -R tom783/design-system --branch main --json headSha,status,conclusi
   둘 다 `npm-publish` 환경 필수 검토자(오너) 승인을 받고 진행했다. 인증은 신뢰 게시자(OIDC — `NODE_AUTH_TOKEN` 비어 있음, npm 게시자
   "GitHub Actions")이고 세 패키지 모두 sigstore provenance 가 붙었다. 세 패키지의 npm `gitHead` 는 `e345d51` 이다. 그 전 게시는 0.3.0
   (2026-11-21, run 44850936920)이고 0.4.0~0.6.0 은 따로 게시하지 않아 0.7.0 에 함께 실렸다.
+- **게시 기록 — 0.7.1(2026-12-03 18:54 KST · 09:54Z).** main `a4e6894` 을 0.7.0 과 같이 release 워크플로로 두 번 돌렸다: ① 리허설
+  [46893437131](https://github.com/tom783/design-system/actions/runs/46893437131) ② 실제 게시 [46898675118](https://github.com/tom783/design-system/actions/runs/46898675118).
+  둘 다 `npm-publish` 오너 승인 · OIDC 신뢰 게시 · 세 패키지 sigstore provenance · npm `gitHead` `a4e6894` · 태그 `v0.7.1` 도 `a4e6894` 이다.
 - **CHANGELOG 는 패키지 tarball 에 들어가지 않는다** — 게시하면 npm 화면에 보이는 것은 패키지 README 다. 그래서 앱 쪽 안내(올릴 때
   할 일)는 저장소 CHANGELOG·루트 README 와 함께 **패키지 README 에도** 둔다(예: tokens·ui·mcp README 「0.3.0에서 올릴 때」, 0.7.1).
   패키지 README 에는 그 패키지에 닿는 줄만 옮기고 코드가 깨지는 것을 맨 앞에 두며, 자세한 것은 CHANGELOG 절로 가는 절대 GitHub 링크로 잇는다.
